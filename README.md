@@ -23,15 +23,7 @@ If a face matches and has not been marked present for the day, it logs the name,
 
 You can review attendance records in the generated file: attendance.csv
 
-📁 Directory Structure
-javascript
-C:/SmartAttendance/
-├── known_faces/
-│   ├── Alice.jpg
-│   ├── Bob.jpg
-├── attendance.csv
-├── attendance_script.py
-known_faces/: contains all reference face images (filenames are treated as names)
+
 
 attendance.csv: stores daily attendance logs
 
